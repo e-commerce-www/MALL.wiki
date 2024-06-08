@@ -18,6 +18,6 @@
 ### Example:
 For instance, if a song has 3 likes given at times t_1, t_2, and t_3, and the current time is t_now, with a half-life T of 7 days, the L_decayed would be calculated as follows:
 
-$$L\_decayed = 0.5^{((t\_now - t\_1) / 7)} + 0.5^{((t\_now - t\_2) / 7)} + 0.5^{((t\_now - t\_3) / 7)}$$
+$$L\\_decayed = 0.5^{((t\\_now - t\_1) / 7)} + 0.5^{((t\\_now - t\_2) / 7)} + 0.5^{((t\\_now - t\_3) / 7)}$$
 
 Through this calculation, you can determine the total number of likes adjusted for their diminishing importance over time.
